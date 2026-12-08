@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FFFAF3" />
+    <title>Slice Club</title>
+    <meta name="description" content="Slice Club — premium wood-fired pizza." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gloock&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="nav" id="nav">
+      <a class="logo" href="#top" aria-label="Slice Club, back to top">
+        <svg
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.2"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3.5 9 Q16 2.5 28.5 9 L16 29.5 Z" />
+          <circle cx="12" cy="12.5" r="1.6" fill="currentColor" stroke="none" />
+          <circle cx="19.5" cy="13" r="1.6" fill="currentColor" stroke="none" />
+          <circle cx="16" cy="19.5" r="1.6" fill="currentColor" stroke="none" />
+        </svg>
+        SLICE CLUB
+      </a>
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="overlay"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M3 7h18M3 17h18" />
+        </svg>
+        <span>Menu</span>
+      </button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#craft">Craft</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#story">Story</a>
+      </nav>
+      <a class="pill" href="#join">Sign Up</a>
+    </header>
+
+    <div
+      class="overlay"
+      id="overlay"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label="Site menu"
+    >
+      <button class="overlay-close" id="closeMenu" aria-label="Close menu">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M5 5l14 14M19 5L5 19" />
+        </svg>
+      </button>
+      <nav aria-label="Site menu">
+        <a href="#menu">Menu</a>
+        <a href="#craft">Craft</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#story">Story</a>
+        <a href="#join">Sign Up</a>
+      </nav>
+      <p class="note">Open Monday to Sunday, 10 am to 10 pm</p>
+    </div>
+
+    <main id="top">
+      <div class="hero-track" id="track">
+        <div class="hero-stage" id="stage">
+          <div class="hero-grid">
+            <div class="copy" id="copy" aria-live="polite">
+              <h1 id="hTitle">Hand-stretched to perfection</h1>
+              <p id="hText">
+                Seventy-two hours of cold fermentation, then opened by hand
+                until the middle is thin and the rim is full of air.
+              </p>
+              <a class="btn" href="#story"
+                >Read story
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+            <div class="pizza" id="pizzaWrap">
+              <svg
+                id="pizzaSvg"
+                viewBox="0 0 600 600"
+                role="img"
+                aria-label="A pizza built up in layers: dough, sauce, cheese, toppings, then baked"
+              >
+                <defs>
+                  <radialGradient id="doughG" cx="45%" cy="40%" r="65%">
+                    <stop offset="0" stop-color="#F3DCA6" />
+                    <stop offset=".7" stop-color="#E0B97C" />
+                    <stop offset="1" stop-color="#CB9A5B" />
+                  </radialGradient>
+                  <radialGradient id="sauceG" cx="42%" cy="38%" r="68%">
+                    <stop offset="0" stop-color="#E24B33" />
+                    <stop offset=".65" stop-color="#C02A1B" />
+                    <stop offset="1" stop-color="#9C1A12" />
+                  </radialGradient>
+                  <radialGradient id="glowG" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="#FF8A2A" stop-opacity=".85" />
+                    <stop
+                      offset=".55"
+                      stop-color="#FF5A10"
+                      stop-opacity=".28"
+                    />
+                    <stop offset="1" stop-color="#FF5A10" stop-opacity="0" />
+                  </radialGradient>
+                  <filter
+                    id="soft"
+                    x="-20%"
+                    y="-20%"
+                    width="140%"
+                    height="140%"
+                  >
+                    <feGaussianBlur stdDeviation="16" />
+                  </filter>
+                </defs>
+                <circle
+                  id="glow"
+                  cx="300"
+                  cy="300"
+                  r="430"
+                  fill="url(#glowG)"
+                  opacity="0"
+                />
+                <circle
+                  cx="316"
+                  cy="330"
+                  r="258"
+                  fill="#000"
+                  opacity=".26"
+                  filter="url(#soft)"
+                />
+                <g id="pz">
+                  <g transform="translate(300 300)">
+                    <g id="gDough"></g>
+                    <g id="gSauce" opacity="0"></g>
+                    <g id="gCheese"></g>
+                    <g id="gBake"></g>
+                    <g id="gTops"></g>
+                  </g>
+                </g>
+                <g id="gPour" opacity="0">
+                  <path
+                    id="pourLine"
+                    d="M300 -460L300 -460"
+                    fill="none"
+                    stroke="#C93022"
+                    stroke-width="24"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    id="pourHi"
+                    d="M294 -460L294 -460"
+                    fill="none"
+                    stroke="#F58B72"
+                    stroke-opacity=".7"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+                </g>
+                <g id="gEmbers"></g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="hero-bottom">
+            <div class="controls">
+              <button class="round" id="prev" aria-label="Previous stage">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M19 12H5M11 6l-6 6 6 6" />
+                </svg>
+              </button>
+              <button class="round" id="next" aria-label="Next stage">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+              <div class="dots" id="dots"></div>
+              <span class="stage-name" id="stageName">Dough</span>
+            </div>
+            <button class="peek" id="peek" aria-label="Go to next stage">
+              <span class="peek-k">Next</span>
+              <span class="peek-t" id="peekT">Slow-simmered sauce</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section class="sec" id="menu">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>The menu</h2>
+            <p>
+              Twelve-inch pizzas, fired to order. Extra basil is always free.
+            </p>
+          </div>
+          <ul class="menu-list">
+            <li>
+              <div class="row">
+                <h3>Margherita</h3>
+                <span class="lead"></span><span class="price">₹349</span>
+              </div>
+              <p>San Marzano tomato, fior di latte, basil, olive oil.</p>
+            </li>
+            <li>
+              <div class="row">
+                <h3>Marinara</h3>
+                <span class="lead"></span><span class="price">₹299</span>
+              </div>
+              <p>Tomato, garlic, oregano, olive oil. No cheese.</p>
+            </li>
+            <li>
+              <div class="row">
+                <h3>Club Special</h3>
+                <span class="lead"></span><span class="price">₹549</span>
+              </div>
+              <p>Pepperoni, black olives, basil, fior di latte.</p>
+            </li>
+            <li>
+              <div class="row">
+                <h3>Diavola</h3>
+                <span class="lead"></span><span class="price">₹499</span>
+              </div>
+              <p>Spicy salami, chilli oil, tomato, fior di latte.</p>
+            </li>
+            <li>
+              <div class="row">
+                <h3>Quattro Formaggi</h3>
+                <span class="lead"></span><span class="price">₹529</span>
+              </div>
+              <p>Fior di latte, gorgonzola, parmesan, provolone.</p>
+            </li>
+            <li>
+              <div class="row">
+                <h3>Funghi</h3>
+                <span class="lead"></span><span class="price">₹449</span>
+              </div>
+              <p>Roasted mushrooms, thyme, garlic oil, fior di latte.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec craft" id="craft">
+        <div class="wrap grid">
+          <div>
+            <h2>Slow dough. Fast oven.</h2>
+            <p class="lede">
+              Most of the work happens before the oven is lit. The rest takes
+              ninety seconds.
+            </p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="time">10 minutes</span>
+              <div>
+                <h3>Mix</h3>
+                <p>
+                  Tipo 00 flour, water, sea salt and a pinch of yeast. 65%
+                  hydration, mixed until just smooth.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="time">72 hours</span>
+              <div>
+                <h3>Rest</h3>
+                <p>
+                  Cold fermentation in the fridge builds flavour and the open,
+                  airy crumb.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="time">30 seconds</span>
+              <div>
+                <h3>Stretch</h3>
+                <p>
+                  Every ball is opened by hand, never rolled, so the rim keeps
+                  its air.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="time">90 seconds</span>
+              <div>
+                <h3>Fire</h3>
+                <p>
+                  Into a wood-fired oven at 450°C (842°F). It comes out when the
+                  crust is leopard-spotted.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="sec" id="ingredients">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Six ingredients, bought carefully.</h2>
+            <p>Short list, so each one has to be good.</p>
+          </div>
+          <div class="ing">
+            <div>
+              <span class="swatch" style="background: #c9241a"></span>
+              <div>
+                <h3>San Marzano tomatoes</h3>
+                <p>
+                  Crushed by hand, salted, and simmered once for four hours.
+                </p>
+              </div>
+            </div>
+            <div>
+              <span class="swatch" style="background: #f6ebd0"></span>
+              <div>
+                <h3>Fior di latte</h3>
+                <p>
+                  Fresh cow's milk mozzarella, torn by hand so it melts
+                  unevenly.
+                </p>
+              </div>
+            </div>
+            <div>
+              <span class="swatch" style="background: #e6d0a0"></span>
+              <div>
+                <h3>Tipo 00 flour</h3>
+                <p>
+                  Milled fine for a soft dough that stretches without tearing.
+                </p>
+              </div>
+            </div>
+            <div>
+              <span class="swatch" style="background: #3f9142"></span>
+              <div>
+                <h3>Basil</h3>
+                <p>
+                  Whole leaves from a local grower, picked the morning they are
+                  used.
+                </p>
+              </div>
+            </div>
+            <div>
+              <span class="swatch" style="background: #b3a22b"></span>
+              <div>
+                <h3>Extra virgin olive oil</h3>
+                <p>
+                  Cold-pressed, poured over the pizza as it leaves the oven.
+                </p>
+              </div>
+            </div>
+            <div>
+              <span class="swatch" style="background: #ece7de"></span>
+              <div>
+                <h3>Sea salt</h3>
+                <p>
+                  Flaky salt in both the dough and the sauce, nothing else
+                  added.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec story" id="story">
+        <div class="wrap grid">
+          <h2>It started on a Sunday.</h2>
+          <div class="body">
+            <p>
+              Friends, one oven, and a rule that nobody leaves until the last
+              slice is shared.
+            </p>
+            <p>
+              The table got bigger, the oven got hotter, and the dough got a lot
+              more patient. The rule stayed the same.
+            </p>
+            <p>
+              Every pizza here is built the way you just watched it: dough,
+              sauce, cheese, toppings, fire. No shortcuts between the steps.
+            </p>
+            <a class="link-arrow" href="#join">Join the club</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot" id="join">
+      <div class="wrap">
+        <div class="grid">
+          <div>
+            <h2>Join the club. Your first slice is on us.</h2>
+            <p class="sub">
+              Get new menu drops and a free slice on your first visit.
+            </p>
+            <form class="join" id="joinForm" novalidate>
+              <label class="sr" for="email">Email address</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <button type="submit">Join the club</button>
+            </form>
+            <p id="joinMsg" role="status"></p>
+          </div>
+          <div class="info">
+            <div>
+              <h3>Hours</h3>
+              <p>Monday to Sunday<br />10 am to 10 pm</p>
+            </div>
+            <div>
+              <h3>Find us</h3>
+              <p>Church Street, Bengaluru, Karnataka 560001</p>
+            </div>
+            <div>
+              <h3>Order</h3>
+              <p>Dine in, takeaway, or delivery within 5 km</p>
+            </div>
+          </div>
+        </div>
+        <p class="legal">© 2026 Slice Club. Sample site.</p>
+      </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
