@@ -1,25 +1,32 @@
-# 🍕 Crust Club – Premium Pizza Website
 
-A modern, visually rich landing page for **Crust Club**, a gourmet wood-fired pizza brand. Built with HTML, CSS, JavaScript and GSAP, with a focus on premium design, smooth scrolling and engaging animations.
+
+# 🍕 Crust Club — Wood-Fired Pizza Experience
+
+A premium, modern landing page for **Crust Club**, a gourmet wood-fired pizza brand. Designed with bold typography, rich visuals, smooth scrolling, and engaging animations to create an immersive restaurant brand experience.
+
+## 🌐 Live Preview
+
+Coming soon...
 
 ## ✨ Features
 
-- Premium, editorial-style website design
-- Responsive layout for desktop and mobile
-- Smooth scrolling and GSAP animations
-- Interactive pizza-making storytelling section
-- Menu and ingredient showcase
-- Brand story and preparation process
-- Newsletter sign-up section
-- Restaurant hours and location information
+- Premium, modern restaurant landing page
+- Responsive design for desktop, tablet, and mobile
+- Interactive navigation
+- Hero section with bold typography and pizza visuals
+- Delicious pizza menu showcase
+- Ingredients and brand storytelling sections
+- Smooth scrolling and scroll-triggered animations
+- Engaging hover interactions
+- Dedicated restaurant information and opening hours
 
 ## 🛠️ Technologies Used
 
 - **HTML5** – Website structure
-- **CSS3** – Styling, layouts and responsive design
-- **JavaScript** – Interactive functionality
-- **GSAP** – Animations and motion effects
-- **ScrollTrigger** – Scroll-based animations
+- **CSS3** – Styling, layouts, and responsive design
+- **JavaScript (Vanilla JS)** – Interactive functionality
+- **GSAP** – Smooth animations and motion effects
+- **GSAP ScrollTrigger** – Scroll-based animations
 - **Google Fonts** – Typography
 
 ## 📁 Project Structure
@@ -35,15 +42,47 @@ crust-club/
 
 ## 🚀 Getting Started
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Open `index.html` using Live Server.
-4. Explore the website in your browser.
+### 1. Clone the repository
 
-## 🎨 Design Direction
+```bash
+git clone https://github.com/codeWithNarayan07/crust-club.git
+```
 
-The website uses a premium visual identity with bold typography, rich colours, food-focused visuals and smooth animations to create an engaging experience.
+### 2. Navigate to the project folder
 
----
+```bash
+cd crust-club
+```
 
-**Crust Club – Slow dough. Fast oven.** 🍕
+### 3. Run the website
+
+Open `index.html` in your browser.
+
+For the best development experience, use the **Live Server** extension in VS Code.
+
+## 🎨 Brand Information
+
+| Detail | Information |
+|---|---|
+| Brand | Crust Club |
+| Category | Gourmet Wood-Fired Pizza |
+| Location | Church Street, Bengaluru, Karnataka 560001 |
+| Opening Hours | Monday – Sunday |
+| Timings | 10:00 AM – 10:00 PM |
+
+## 📱 Responsive Design
+
+The website is designed to provide a consistent experience across:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Mobile devices
+
+## 👨‍💻 Author
+
+**Narayan Ammannavar**
+
+- GitHub: [@codeWithNarayan07](https://github.com/codeWithNarayan07)
+- LinkedIn: [Narayan Ammannavar](https://www.linkedin.com/in/narayan-ammannavar/)
+
