@@ -50,6 +50,7 @@ git clone https://github.com/codeWithNarayan07/crust-club.git
 ```bash
 cd crust-club
 ```
+<<<<<<< HEAD
 
 ### 3. Run the website
 
@@ -82,3 +83,38 @@ The website is designed to provide a consistent experience across:
 
 - GitHub: [@codeWithNarayan07](https://github.com/codeWithNarayan07)
 - LinkedIn: [Narayan Ammannavar](https://www.linkedin.com/in/narayan-ammannavar/)
+=======
+
+### 3. Run the website
+
+Open `index.html` in your browser.
+
+For the best development experience, use the **Live Server** extension in VS Code.
+
+## 🎨 Brand Information
+
+| Detail | Information |
+|---|---|
+| Brand | Crust Club |
+| Category | Gourmet Wood-Fired Pizza |
+| Location | Church Street, Bengaluru, Karnataka 560001 |
+| Opening Hours | Monday – Sunday |
+| Timings | 10:00 AM – 10:00 PM |
+
+## 📱 Responsive Design
+
+The website is designed to provide a consistent experience across:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Mobile devices
+
+## 👨‍💻 Author
+
+**Narayan Ammannavar**
+
+- GitHub: [@codeWithNarayan07](https://github.com/codeWithNarayan07)
+- LinkedIn: [Narayan Ammannavar](https://www.linkedin.com/in/narayan-ammannavar/)
+
+>>>>>>> 7ae222d4f406c1132db11c37b04f44cb628d563b
